@@ -1,0 +1,46 @@
+{
+ "id": 14,
+ "title": "The First Secret in a Video Game (1980)",
+ "year": "1980",
+ "game": "Adventure",
+ "hook": "A HIDDEN NAME",
+ "sprite": "cartridge",
+ "palette": "blue",
+ "highlight": [
+  "secret",
+  "name",
+  "credit",
+  "easter"
+ ],
+ "lines": [
+  {
+   "text": "In 1980, Atari did not put game makers' names in its games."
+  },
+  {
+   "text": "Warren Robinett, who made the game Adventure, did not like that."
+  },
+  {
+   "text": "So he secretly hid his name in a hidden room in the game.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "To find it, you needed a tiny invisible dot."
+  },
+  {
+   "text": "It became one of the first famous Easter eggs in gaming history."
+  },
+  {
+   "text": "What is the best Easter egg you ever found?"
+  }
+ ],
+ "caption": "The first famous video game Easter egg 🥚 #atari #easteregg #retrogaming #gamingfacts #gaming",
+ "tags": [
+  "atari",
+  "adventure",
+  "easter egg",
+  "warren robinett",
+  "gaming facts",
+  "shorts"
+ ]
+}

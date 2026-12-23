@@ -1,0 +1,45 @@
+{
+ "id": 28,
+ "title": "Kirby Was Named After a Lawyer (1992)",
+ "year": "1992",
+ "game": "Kirby",
+ "hook": "NAMED AFTER A LAWYER",
+ "sprite": "heart",
+ "palette": "blue",
+ "highlight": [
+  "lawyer",
+  "king",
+  "kong",
+  "won"
+ ],
+ "lines": [
+  {
+   "text": "In 1983, a giant movie studio sued Nintendo."
+  },
+  {
+   "text": "They said Donkey Kong copied King Kong."
+  },
+  {
+   "text": "Nintendo's lawyer, John Kirby, fought back."
+  },
+  {
+   "text": "And Nintendo won.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Years later, a little pink hero got his name. Kirby. Many say it was a thank-you."
+  },
+  {
+   "text": "Did you know Kirby had a lawyer?"
+  }
+ ],
+ "caption": "Kirby might be named after Nintendo's lawyer ⚖️ #kirby #nintendo #donkeykong #retrogaming #gamingfacts",
+ "tags": [
+  "kirby",
+  "nintendo",
+  "king kong lawsuit",
+  "gaming facts",
+  "shorts"
+ ]
+}

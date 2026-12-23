@@ -1,0 +1,46 @@
+{
+ "id": 9,
+ "title": "This Game Boy Survived a Bombing (1991)",
+ "year": "1991",
+ "game": "Game Boy",
+ "hook": "IT SURVIVED A BOMB",
+ "sprite": "heart",
+ "palette": "blue",
+ "highlight": [
+  "bombing",
+  "survived",
+  "still",
+  "works"
+ ],
+ "lines": [
+  {
+   "text": "In 1991, a soldier took his Game Boy to the Gulf War."
+  },
+  {
+   "text": "During a bombing, the barracks caught fire."
+  },
+  {
+   "text": "The Game Boy was badly burned. The plastic melted."
+  },
+  {
+   "text": "But when they turned it on, it still worked.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Nintendo put it on display in its New York store, still playing Tetris."
+  },
+  {
+   "text": "Is your old Game Boy still alive?"
+  }
+ ],
+ "caption": "This Game Boy survived a bombing and still works 💥 #gameboy #nintendo #retrogaming #gamingfacts #tetris",
+ "tags": [
+  "game boy",
+  "nintendo",
+  "retro gaming",
+  "gaming facts",
+  "tetris",
+  "shorts"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": 21,
+ "title": "Why Mario Has a Mustache (1981)",
+ "year": "1981",
+ "game": "Mario",
+ "hook": "IT WAS A PIXEL TRICK",
+ "sprite": "star",
+ "palette": "blue",
+ "highlight": [
+  "mustache",
+  "cap",
+  "pixels",
+  "overalls"
+ ],
+ "lines": [
+  {
+   "text": "Why does Mario have a mustache?"
+  },
+  {
+   "text": "In 1981, a character was only a few pixels tall."
+  },
+  {
+   "text": "A mouth was too hard to draw, so Miyamoto gave him a mustache.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Hair was too hard to animate, so he got a cap."
+  },
+  {
+   "text": "And overalls made his arms easy to see when he moved."
+  },
+  {
+   "text": "Mario is basically a pixel trick. Did you know?"
+  }
+ ],
+ "caption": "Mario's mustache is a pixel trick 👨 #mario #nintendo #pixelart #retrogaming #gamingfacts",
+ "tags": [
+  "mario",
+  "pixel art",
+  "nintendo",
+  "miyamoto",
+  "gaming facts",
+  "shorts"
+ ]
+}

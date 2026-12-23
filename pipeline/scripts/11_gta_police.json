@@ -1,0 +1,46 @@
+{
+ "id": 11,
+ "title": "GTA Exists Because of a Police Bug (1997)",
+ "year": "1997",
+ "game": "Grand Theft Auto",
+ "hook": "A BUG SAVED IT",
+ "sprite": "skull",
+ "palette": "purple",
+ "highlight": [
+  "bug",
+  "police",
+  "race'n'chase",
+  "aggressive"
+ ],
+ "lines": [
+  {
+   "text": "The first Grand Theft Auto almost never happened."
+  },
+  {
+   "text": "It started as a racing game called Race 'n' Chase."
+  },
+  {
+   "text": "Then a bug made the police cars crazy aggressive."
+  },
+  {
+   "text": "They chased and rammed you nonstop.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Testers said it was the most fun part, so the team kept it."
+  },
+  {
+   "text": "That bug became the heart of GTA. Which GTA is the best?"
+  }
+ ],
+ "caption": "GTA was built on a bug 🚓 #gta #rockstar #retrogaming #gamingfacts #gaming",
+ "tags": [
+  "gta",
+  "grand theft auto",
+  "rockstar",
+  "dma design",
+  "gaming facts",
+  "shorts"
+ ]
+}

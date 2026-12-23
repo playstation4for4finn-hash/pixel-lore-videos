@@ -1,0 +1,46 @@
+{
+ "id": 20,
+ "title": "Mario Was Not a Plumber First (1981)",
+ "year": "1981",
+ "game": "Donkey Kong",
+ "hook": "HE WASN'T A PLUMBER",
+ "sprite": "star",
+ "palette": "orange",
+ "highlight": [
+  "carpenter",
+  "plumber",
+  "pipes",
+  "sewers"
+ ],
+ "lines": [
+  {
+   "text": "Everybody knows Mario as a plumber."
+  },
+  {
+   "text": "But in his first game, Donkey Kong in 1981, he was a carpenter.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "He climbed a construction site to save Pauline."
+  },
+  {
+   "text": "Only in 1983, in Mario Bros., did he move to pipes and sewers."
+  },
+  {
+   "text": "That is when Mario became a plumber."
+  },
+  {
+   "text": "Did you know Mario changed jobs?"
+  }
+ ],
+ "caption": "Mario's first job was carpenter 🔨 #mario #donkeykong #nintendo #retrogaming #gamingfacts",
+ "tags": [
+  "mario",
+  "donkey kong",
+  "nintendo",
+  "retro gaming",
+  "gaming facts",
+  "shorts"
+ ]
+}

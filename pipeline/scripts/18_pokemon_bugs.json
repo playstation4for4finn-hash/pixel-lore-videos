@@ -1,0 +1,45 @@
+{
+ "id": 18,
+ "title": "Pokémon Started With Bugs (1996)",
+ "year": "1996",
+ "game": "Pokémon",
+ "hook": "IT STARTED WITH BUGS",
+ "sprite": "coin",
+ "palette": "green",
+ "highlight": [
+  "insects",
+  "collecting",
+  "trade",
+  "cable"
+ ],
+ "lines": [
+  {
+   "text": "Pokémon started long before 1996."
+  },
+  {
+   "text": "As a kid in Japan, Satoshi Tajiri loved collecting insects."
+  },
+  {
+   "text": "He wanted kids to feel that same joy of catching and collecting."
+  },
+  {
+   "text": "Then he saw the Game Boy link cable, and imagined creatures crawling through it.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "That idea became Pokémon, and trading was born."
+  },
+  {
+   "text": "Which was your first Pokémon?"
+  }
+ ],
+ "caption": "Pokémon was inspired by bug collecting 🐛 #pokemon #gameboy #retrogaming #gamingfacts #nintendo",
+ "tags": [
+  "pokemon",
+  "satoshi tajiri",
+  "game boy",
+  "gaming facts",
+  "shorts"
+ ]
+}

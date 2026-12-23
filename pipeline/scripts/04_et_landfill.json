@@ -1,0 +1,52 @@
+{
+ "id": 4,
+ "title": "Atari Buried Its Worst Game in the Desert (1983)",
+ "year": "1983",
+ "game": "E.T. for Atari",
+ "hook": "BURIED IN THE DESERT",
+ "sprite": "skull",
+ "palette": "orange",
+ "highlight": [
+  "five",
+  "weeks",
+  "desert",
+  "buried",
+  "2014"
+ ],
+ "lines": [
+  {
+   "text": "In 1982, Atari had just five weeks to make a video game for the movie E.T."
+  },
+  {
+   "text": "The game came out in time for Christmas. Players hated it."
+  },
+  {
+   "text": "Atari was left with piles of unsold cartridges."
+  },
+  {
+   "text": "In 1983, trucks dumped them into a landfill in the New Mexico desert.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "For years, people called it an urban legend."
+  },
+  {
+   "text": "Then in 2014, a dig crew found them. It was real.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Would you buy one of those cartridges?"
+  }
+ ],
+ "caption": "Atari really buried its games in the desert 🏜️ #atari #et #retrogaming #gamingfacts #gaming",
+ "tags": [
+  "atari",
+  "e.t.",
+  "retro gaming",
+  "gaming facts",
+  "video game crash",
+  "shorts"
+ ]
+}

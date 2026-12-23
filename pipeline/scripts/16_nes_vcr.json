@@ -1,0 +1,46 @@
+{
+ "id": 16,
+ "title": "The NES Was Disguised as a VCR (1985)",
+ "year": "1985",
+ "game": "NES",
+ "hook": "IT WAS A DISGUISE",
+ "sprite": "controller",
+ "palette": "purple",
+ "highlight": [
+  "toy",
+  "vcr",
+  "robot",
+  "crash"
+ ],
+ "lines": [
+  {
+   "text": "In 1983, the video game market in America crashed."
+  },
+  {
+   "text": "Stores did not want to sell game consoles anymore."
+  },
+  {
+   "text": "So when Nintendo launched the NES in 1985, it used a trick."
+  },
+  {
+   "text": "It looked like a VCR, and came with a little robot, so stores would sell it as a toy.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "It worked. The NES saved video games in America."
+  },
+  {
+   "text": "Did you have to blow into your cartridges?"
+  }
+ ],
+ "caption": "The NES was disguised as a toy 🤖 #nes #nintendo #retrogaming #gamingfacts #80s",
+ "tags": [
+  "nes",
+  "nintendo",
+  "video game crash",
+  "retro gaming",
+  "gaming facts",
+  "shorts"
+ ]
+}

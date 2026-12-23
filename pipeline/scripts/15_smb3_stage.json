@@ -1,0 +1,46 @@
+{
+ "id": 15,
+ "title": "Super Mario Bros. 3 Was a Stage Play (1988)",
+ "year": "1988",
+ "game": "Super Mario Bros. 3",
+ "hook": "IT WAS ALL A SHOW",
+ "sprite": "star",
+ "palette": "red",
+ "highlight": [
+  "curtain",
+  "stage",
+  "play",
+  "backstage"
+ ],
+ "lines": [
+  {
+   "text": "Look closely at Super Mario Bros. 3 from 1988."
+  },
+  {
+   "text": "The game starts with a curtain going up."
+  },
+  {
+   "text": "Platforms are bolted to the background. Some hang from the ceiling."
+  },
+  {
+   "text": "And at the end of each level, Mario walks off into the dark, backstage."
+  },
+  {
+   "text": "Shigeru Miyamoto confirmed it: the whole game is a stage play.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Did you ever notice the curtain?"
+  }
+ ],
+ "caption": "Super Mario Bros. 3 is a stage play 🎭 #mario #nintendo #retrogaming #gamingfacts #nes",
+ "tags": [
+  "super mario bros 3",
+  "mario",
+  "nintendo",
+  "nes",
+  "gaming facts",
+  "shorts"
+ ]
+}

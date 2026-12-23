@@ -1,0 +1,46 @@
+{
+ "id": 13,
+ "title": "The Biggest Twist of 1986",
+ "year": "1986",
+ "game": "Metroid",
+ "hook": "NOBODY SAW IT COMING",
+ "sprite": "star",
+ "palette": "orange",
+ "highlight": [
+  "woman",
+  "samus",
+  "twist",
+  "armor"
+ ],
+ "lines": [
+  {
+   "text": "In 1986, players spent hours in the Metroid caves as a hero in armor."
+  },
+  {
+   "text": "Most players assumed the hero was a man."
+  },
+  {
+   "text": "But if you beat the game fast enough, the armor came off."
+  },
+  {
+   "text": "The hero, Samus Aran, was a woman.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "It was one of the first big twists in video game history."
+  },
+  {
+   "text": "Did you know this when you first played?"
+  }
+ ],
+ "caption": "The plot twist of 1986 👀 #metroid #samus #nintendo #retrogaming #gamingfacts",
+ "tags": [
+  "metroid",
+  "samus",
+  "nintendo",
+  "retro gaming",
+  "gaming facts",
+  "shorts"
+ ]
+}

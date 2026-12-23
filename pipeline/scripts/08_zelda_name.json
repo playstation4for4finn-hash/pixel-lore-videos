@@ -1,0 +1,45 @@
+{
+ "id": 8,
+ "title": "Zelda Was Named After a Real Person (1986)",
+ "year": "1986",
+ "game": "The Legend of Zelda",
+ "hook": "SHE WAS REAL",
+ "sprite": "heart",
+ "palette": "green",
+ "highlight": [
+  "zelda",
+  "fitzgerald",
+  "real"
+ ],
+ "lines": [
+  {
+   "text": "The Legend of Zelda came out in 1986."
+  },
+  {
+   "text": "But where did the name Zelda come from?"
+  },
+  {
+   "text": "It came from a real woman: Zelda Fitzgerald.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "She was a famous American writer, and wife of novelist F. Scott Fitzgerald."
+  },
+  {
+   "text": "Shigeru Miyamoto said he simply liked the sound of her name."
+  },
+  {
+   "text": "Did you think Zelda was the boy in green?"
+  }
+ ],
+ "caption": "Zelda was named after a real woman 👑 #zelda #nintendo #retrogaming #gamingfacts #gaming",
+ "tags": [
+  "zelda",
+  "legend of zelda",
+  "nintendo",
+  "miyamoto",
+  "gaming facts",
+  "shorts"
+ ]
+}

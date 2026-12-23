@@ -1,0 +1,46 @@
+{
+ "id": 10,
+ "title": "How the Duck Hunt Gun Really Worked (1984)",
+ "year": "1984",
+ "game": "Duck Hunt",
+ "hook": "THE SCREEN BLINKED",
+ "sprite": "star",
+ "palette": "blue",
+ "highlight": [
+  "black",
+  "white",
+  "box",
+  "flash"
+ ],
+ "lines": [
+  {
+   "text": "How did the Duck Hunt gun know you hit the duck?"
+  },
+  {
+   "text": "The gun had no laser. It only had a light sensor."
+  },
+  {
+   "text": "When you pulled the trigger, the screen turned black for a split second."
+  },
+  {
+   "text": "Then a white box appeared exactly where the duck was.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "If the gun saw white, it was a hit. Too fast for your eyes to notice."
+  },
+  {
+   "text": "Did you ever cheat by holding it to the TV?"
+  }
+ ],
+ "caption": "The Duck Hunt screen secretly flashed 🦆 #duckhunt #nes #nintendo #retrogaming #gamingfacts",
+ "tags": [
+  "duck hunt",
+  "nes zapper",
+  "nintendo",
+  "retro gaming",
+  "gaming facts",
+  "shorts"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": 19,
+ "title": "Pong's Sound Was an Accident (1972)",
+ "year": "1972",
+ "game": "Pong",
+ "hook": "LISTEN CLOSELY",
+ "sprite": "coin",
+ "palette": "blue",
+ "highlight": [
+  "beep",
+  "circuit",
+  "already",
+  "free"
+ ],
+ "lines": [
+  {
+   "text": "You know the famous Pong beep."
+  },
+  {
+   "text": "In 1972, the engineer Allan Alcorn was told to add crowd sounds."
+  },
+  {
+   "text": "But he had no time and no budget."
+  },
+  {
+   "text": "So he used tones that were already inside the circuit board.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "That simple beep became one of the most famous sounds in gaming."
+  },
+  {
+   "text": "What game sound is stuck in your head?"
+  }
+ ],
+ "caption": "The Pong beep was a shortcut 🔊 #pong #atari #retrogaming #gamingfacts #arcade",
+ "tags": [
+  "pong",
+  "atari",
+  "allan alcorn",
+  "gaming facts",
+  "shorts"
+ ]
+}

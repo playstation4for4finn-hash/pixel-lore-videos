@@ -1,0 +1,45 @@
+{
+ "id": 2,
+ "title": "Tetris Was Made Out of Text (1984)",
+ "year": "1984",
+ "game": "Tetris",
+ "hook": "NO GRAPHICS AT ALL",
+ "sprite": "cartridge",
+ "palette": "green",
+ "highlight": [
+  "text",
+  "four",
+  "tennis",
+  "brackets"
+ ],
+ "lines": [
+  {
+   "text": "In 1984, a Moscow computer scientist built a game on a machine with no graphics."
+  },
+  {
+   "text": "His name was Alexey Pajitnov."
+  },
+  {
+   "text": "His computer could only show letters and symbols."
+  },
+  {
+   "text": "So every falling block was made out of text brackets.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "The name? Tetra, Greek for four, plus tennis, his favorite sport."
+  },
+  {
+   "text": "Would you have played it like that?"
+  }
+ ],
+ "caption": "Tetris started as blocks made of TEXT 🤯 #tetris #retrogaming #gamingfacts #gaming #80s",
+ "tags": [
+  "tetris",
+  "retro gaming",
+  "gaming facts",
+  "alexey pajitnov",
+  "shorts"
+ ]
+}

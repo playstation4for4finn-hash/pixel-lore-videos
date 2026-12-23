@@ -1,0 +1,46 @@
+{
+ "id": 7,
+ "title": "Combos Were a Bug in Street Fighter II (1991)",
+ "year": "1991",
+ "game": "Street Fighter II",
+ "hook": "IT WAS A BUG",
+ "sprite": "joystick",
+ "palette": "orange",
+ "highlight": [
+  "combos",
+  "bug",
+  "glitch",
+  "cancel"
+ ],
+ "lines": [
+  {
+   "text": "Every fighting game today has combos."
+  },
+  {
+   "text": "But in 1991, combos were never planned."
+  },
+  {
+   "text": "While testing Street Fighter II, the team noticed a strange bug."
+  },
+  {
+   "text": "Some attacks could cancel into the next one, before the first one ended.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "They thought it was too hard for players to find, so they left it in."
+  },
+  {
+   "text": "Players found it. And fighting games changed forever. Who is your main?"
+  }
+ ],
+ "caption": "Combos were an accident 🥊 #streetfighter #capcom #retrogaming #gamingfacts #fightinggames",
+ "tags": [
+  "street fighter 2",
+  "combos",
+  "capcom",
+  "gaming facts",
+  "fighting games",
+  "shorts"
+ ]
+}

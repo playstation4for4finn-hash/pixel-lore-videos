@@ -1,0 +1,46 @@
+{
+ "id": 5,
+ "title": "The First Pong Machine Broke From Too Much Money (1972)",
+ "year": "1972",
+ "game": "Pong",
+ "hook": "IT BROKE ON DAY TWO",
+ "sprite": "coin",
+ "palette": "green",
+ "highlight": [
+  "quarters",
+  "broke",
+  "coin",
+  "tavern"
+ ],
+ "lines": [
+  {
+   "text": "In 1972, Atari put its first Pong machine in a small bar in California."
+  },
+  {
+   "text": "Soon after, the bar owner called. The machine had stopped working."
+  },
+  {
+   "text": "An engineer drove over to fix it."
+  },
+  {
+   "text": "The problem? The coin box was so full of quarters, it jammed.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "That is when Atari knew Pong would be huge."
+  },
+  {
+   "text": "What is the best broken thing you have ever seen?"
+  }
+ ],
+ "caption": "Pong broke because it made TOO much money 🪙 #pong #atari #retrogaming #arcade #gamingfacts",
+ "tags": [
+  "pong",
+  "atari",
+  "arcade",
+  "retro gaming",
+  "gaming facts",
+  "shorts"
+ ]
+}

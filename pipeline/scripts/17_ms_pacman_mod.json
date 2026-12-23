@@ -1,0 +1,45 @@
+{
+ "id": 17,
+ "title": "Ms. Pac-Man Started as a Hack (1981)",
+ "year": "1981",
+ "game": "Ms. Pac-Man",
+ "hook": "IT WAS A HACK",
+ "sprite": "joystick",
+ "palette": "red",
+ "highlight": [
+  "hack",
+  "students",
+  "crazy",
+  "otto"
+ ],
+ "lines": [
+  {
+   "text": "Ms. Pac-Man was not made by the company that made Pac-Man."
+  },
+  {
+   "text": "It started as an unofficial add-on kit made by a few young programmers."
+  },
+  {
+   "text": "Its name was Crazy Otto."
+  },
+  {
+   "text": "Instead of suing them, Midway bought it.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "They turned it into Ms. Pac-Man, one of the best-selling arcade games ever."
+  },
+  {
+   "text": "Pac-Man or Ms. Pac-Man?"
+  }
+ ],
+ "caption": "Ms. Pac-Man started as a fan hack 🎀 #mspacman #arcade #retrogaming #gamingfacts #80s",
+ "tags": [
+  "ms pac-man",
+  "arcade",
+  "retro gaming",
+  "gaming facts",
+  "shorts"
+ ]
+}

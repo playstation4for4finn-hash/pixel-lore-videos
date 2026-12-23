@@ -1,0 +1,44 @@
+{
+ "id": 23,
+ "title": "Why Link Is Called Link (1986)",
+ "year": "1986",
+ "game": "The Legend of Zelda",
+ "hook": "HIS NAME HAS A MEANING",
+ "sprite": "heart",
+ "palette": "purple",
+ "highlight": [
+  "link",
+  "connect",
+  "you"
+ ],
+ "lines": [
+  {
+   "text": "The hero of Zelda is not called Zelda."
+  },
+  {
+   "text": "He is called Link. But why?"
+  },
+  {
+   "text": "Nintendo's developers have explained it."
+  },
+  {
+   "text": "He is the link between you, the player, and the game world.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "That is also why he almost never talks. He is meant to be you."
+  },
+  {
+   "text": "Did you ever call him Zelda?"
+  }
+ ],
+ "caption": "Link's name has a secret meaning 🗡️ #zelda #link #nintendo #retrogaming #gamingfacts",
+ "tags": [
+  "zelda",
+  "link",
+  "nintendo",
+  "gaming facts",
+  "shorts"
+ ]
+}

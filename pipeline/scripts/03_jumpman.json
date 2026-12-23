@@ -1,0 +1,46 @@
+{
+ "id": 3,
+ "title": "Mario's First Name Was Jumpman (1981)",
+ "year": "1981",
+ "game": "Donkey Kong",
+ "hook": "HE HAD ANOTHER NAME",
+ "sprite": "star",
+ "palette": "red",
+ "highlight": [
+  "jumpman",
+  "mario",
+  "rent",
+  "landlord"
+ ],
+ "lines": [
+  {
+   "text": "In 1981, Nintendo's most famous hero had a different name."
+  },
+  {
+   "text": "In the arcade game Donkey Kong, he was simply called Jumpman."
+  },
+  {
+   "text": "Then Nintendo of America needed a real name."
+  },
+  {
+   "text": "The story goes: their warehouse landlord walked in, angry about late rent."
+  },
+  {
+   "text": "His name was Mario Segale.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "And that is how Mario got his name. Did you know?"
+  }
+ ],
+ "caption": "Mario was named after... a landlord? 🏢 #mario #nintendo #donkeykong #retrogaming #gamingfacts",
+ "tags": [
+  "mario",
+  "jumpman",
+  "donkey kong",
+  "nintendo",
+  "retro gaming",
+  "shorts"
+ ]
+}

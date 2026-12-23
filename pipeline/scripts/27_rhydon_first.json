@@ -1,0 +1,45 @@
+{
+ "id": 27,
+ "title": "Pokémon Number One Was Not Bulbasaur (1996)",
+ "year": "1996",
+ "game": "Pokémon",
+ "hook": "NOT BULBASAUR",
+ "sprite": "coin",
+ "palette": "orange",
+ "highlight": [
+  "rhydon",
+  "code",
+  "number",
+  "one"
+ ],
+ "lines": [
+  {
+   "text": "In the Pokédex, number one is Bulbasaur."
+  },
+  {
+   "text": "But inside the code of the very first Pokémon games, the order was different."
+  },
+  {
+   "text": "There, Pokémon number one is Rhydon.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "That is why many fans believe Rhydon was the first Pokémon ever created."
+  },
+  {
+   "text": "Bulbasaur is only number one hundred fifty-three in that hidden list."
+  },
+  {
+   "text": "Who should be number one?"
+  }
+ ],
+ "caption": "Pokémon #1 in the code is Rhydon 🦏 #pokemon #rhydon #gameboy #retrogaming #gamingfacts",
+ "tags": [
+  "pokemon",
+  "rhydon",
+  "game boy",
+  "gaming facts",
+  "shorts"
+ ]
+}

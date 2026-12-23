@@ -1,0 +1,44 @@
+{
+ "id": 12,
+ "title": "Kirby Was Just a Placeholder (1992)",
+ "year": "1992",
+ "game": "Kirby",
+ "hook": "HE WAS TEMPORARY",
+ "sprite": "heart",
+ "palette": "purple",
+ "highlight": [
+  "placeholder",
+  "temporary",
+  "round"
+ ],
+ "lines": [
+  {
+   "text": "Kirby was never supposed to look like that."
+  },
+  {
+   "text": "In 1992, the designer drew a simple round blob."
+  },
+  {
+   "text": "It was only a placeholder, to test the game until the real hero was ready.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "But the team got used to the little round guy."
+  },
+  {
+   "text": "So the placeholder became the final character."
+  },
+  {
+   "text": "Should Kirby have looked different? Yes or no?"
+  }
+ ],
+ "caption": "Kirby was only supposed to be temporary 🩷 #kirby #nintendo #retrogaming #gamingfacts #gaming",
+ "tags": [
+  "kirby",
+  "nintendo",
+  "hal laboratory",
+  "gaming facts",
+  "shorts"
+ ]
+}

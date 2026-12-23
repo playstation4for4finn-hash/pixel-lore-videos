@@ -1,0 +1,46 @@
+{
+ "id": 22,
+ "title": "Why Tetris Came With the Game Boy (1989)",
+ "year": "1989",
+ "game": "Game Boy",
+ "hook": "NOT MARIO?",
+ "sprite": "cartridge",
+ "palette": "green",
+ "highlight": [
+  "tetris",
+  "everyone",
+  "boys",
+  "bundle"
+ ],
+ "lines": [
+  {
+   "text": "When the Game Boy launched in America in 1989, it did not come with Mario."
+  },
+  {
+   "text": "It came with Tetris."
+  },
+  {
+   "text": "A game dealer named Henk Rogers convinced Nintendo with one argument."
+  },
+  {
+   "text": "If you want only boys to buy it, pack in Mario. If you want everyone, pack in Tetris.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "He was right. Tetris made the Game Boy a giant hit."
+  },
+  {
+   "text": "Tetris or Mario: which would you pick?"
+  }
+ ],
+ "caption": "The Game Boy came with Tetris for a genius reason 🧱 #gameboy #tetris #nintendo #retrogaming #gamingfacts",
+ "tags": [
+  "game boy",
+  "tetris",
+  "henk rogers",
+  "nintendo",
+  "gaming facts",
+  "shorts"
+ ]
+}

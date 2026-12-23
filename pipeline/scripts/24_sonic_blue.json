@@ -1,0 +1,45 @@
+{
+ "id": 24,
+ "title": "Why Sonic Is Blue (1991)",
+ "year": "1991",
+ "game": "Sonic",
+ "hook": "IT'S A LOGO",
+ "sprite": "coin",
+ "palette": "blue",
+ "highlight": [
+  "blue",
+  "logo",
+  "sega",
+  "mario"
+ ],
+ "lines": [
+  {
+   "text": "In 1991, Sega needed a hero to beat Mario."
+  },
+  {
+   "text": "They tested many designs. A rabbit, a dog, even a man in pajamas."
+  },
+  {
+   "text": "The winner was a fast hedgehog."
+  },
+  {
+   "text": "And his blue color? It matches the blue of the Sega logo.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Sonic was a walking advertisement for Sega."
+  },
+  {
+   "text": "Team Sonic or Team Mario?"
+  }
+ ],
+ "caption": "Sonic is blue for a business reason 💙 #sonic #sega #retrogaming #gamingfacts #90s",
+ "tags": [
+  "sonic",
+  "sega",
+  "retro gaming",
+  "gaming facts",
+  "shorts"
+ ]
+}

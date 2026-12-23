@@ -1,0 +1,45 @@
+{
+ "id": 25,
+ "title": "Why Donkey Kong Is Called Donkey Kong (1981)",
+ "year": "1981",
+ "game": "Donkey Kong",
+ "hook": "THERE'S NO DONKEY",
+ "sprite": "skull",
+ "palette": "orange",
+ "highlight": [
+  "stubborn",
+  "donkey",
+  "ape",
+  "dictionary"
+ ],
+ "lines": [
+  {
+   "text": "Donkey Kong is a gorilla. So why the donkey?"
+  },
+  {
+   "text": "In 1981, Shigeru Miyamoto wanted a name that meant stubborn ape."
+  },
+  {
+   "text": "He was told donkey can mean stubborn or silly in English.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Kong was used for big apes in movies."
+  },
+  {
+   "text": "Put together: Donkey Kong. Nintendo staff in America thought it was a strange name."
+  },
+  {
+   "text": "Is it a good name or not?"
+  }
+ ],
+ "caption": "Donkey Kong's name is a translation story 🦍 #donkeykong #nintendo #retrogaming #gamingfacts #arcade",
+ "tags": [
+  "donkey kong",
+  "nintendo",
+  "miyamoto",
+  "gaming facts",
+  "shorts"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": 6,
+ "title": "Nintendo Is Older Than Cars (1889)",
+ "year": "1889",
+ "game": "Nintendo",
+ "hook": "OLDER THAN CARS",
+ "sprite": "cartridge",
+ "palette": "red",
+ "highlight": [
+  "1889",
+  "cards",
+  "playing",
+  "kyoto"
+ ],
+ "lines": [
+  {
+   "text": "Nintendo was founded in 1889."
+  },
+  {
+   "text": "That is before most people had ever seen a car."
+  },
+  {
+   "text": "But it did not make video games."
+  },
+  {
+   "text": "It made hand-painted playing cards in Kyoto, Japan.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Video games only came almost one hundred years later."
+  },
+  {
+   "text": "Which Nintendo console did you grow up with?"
+  }
+ ],
+ "caption": "Nintendo started in 1889 making playing cards 🃏 #nintendo #gamingfacts #retrogaming #gaming #history",
+ "tags": [
+  "nintendo",
+  "hanafuda",
+  "gaming history",
+  "gaming facts",
+  "shorts"
+ ]
+}

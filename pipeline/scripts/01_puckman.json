@@ -1,0 +1,22 @@
+{
+  "id": 1,
+  "title": "Pac-Man Was Almost Called Puck-Man (1980)",
+  "year": "1980",
+  "game": "Pac-Man",
+  "hook": "IT HAD A SECRET NAME",
+  "sprite": "joystick",
+  "palette": "blue",
+  "highlight": ["puck-man", "f", "p", "pac-man", "vandals", "chomping"],
+  "lines": [
+    {"text": "Pac-Man was almost called something very different."},
+    {"text": "In Japan, the game launched in 1980 as Puck-Man."},
+    {"text": "The name came from paku paku, the Japanese sound for chomping.", "say": "The name came from pakku pakku, the Japanese sound for chomping."},
+    {"text": "But before it came to America, there was one big worry."},
+    {"text": "Vandals could scratch one letter on the arcade cabinet..."},
+    {"text": "...and turn the P into an F.", "say": "and turn the P, into an F.", "twist": true, "pause": 0.4},
+    {"text": "So Puck-Man became Pac-Man.", "twist": true},
+    {"text": "Did you know this? Yes or no?"}
+  ],
+  "caption": "Pac-Man had a different name in Japan 👻 And the reason it changed is... wow. Did you know? 👇 #pacman #retrogaming #gamingfacts #arcade #gaming",
+  "tags": ["pac-man", "pacman", "retro gaming", "gaming facts", "arcade", "namco", "shorts"]
+}
