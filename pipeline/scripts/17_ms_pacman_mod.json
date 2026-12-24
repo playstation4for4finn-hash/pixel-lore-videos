@@ -14,7 +14,12 @@
  ],
  "lines": [
   {
-   "text": "Ms. Pac-Man was not made by the company that made Pac-Man."
+   "text": "Ms. Pac-Man started as a hack.",
+   "pause": 0.12
+  },
+  {
+   "text": "It was not made by the company behind Pac-Man.",
+   "pause": 0.12
   },
   {
    "text": "It started as an unofficial add-on kit made by a few young programmers."

@@ -14,7 +14,12 @@
  ],
  "lines": [
   {
-   "text": "In the Pokédex, number one is Bulbasaur."
+   "text": "Pokémon number one is not Bulbasaur.",
+   "pause": 0.12
+  },
+  {
+   "text": "Yes, the Pokédex starts with Bulbasaur.",
+   "pause": 0.12
   },
   {
    "text": "But inside the code of the very first Pokémon games, the order was different."

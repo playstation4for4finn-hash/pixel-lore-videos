@@ -14,7 +14,12 @@
  ],
  "lines": [
   {
-   "text": "In 1986, players spent hours in the Metroid caves as a hero in armor."
+   "text": "This 1986 game hid a twist nobody expected.",
+   "pause": 0.12
+  },
+  {
+   "text": "Players spent hours in the Metroid caves as a hero in armor.",
+   "pause": 0.12
   },
   {
    "text": "Most players assumed the hero was a man."

@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "Every fighting game today has combos."
+   "text": "Combos were never supposed to exist.",
+   "pause": 0.12
   },
   {
-   "text": "But in 1991, combos were never planned."
+   "text": "In 1991, nobody planned them.",
+   "pause": 0.12
   },
   {
    "text": "While testing Street Fighter II, the team noticed a strange bug."

@@ -14,7 +14,8 @@
  ],
  "lines": [
   {
-   "text": "Why does Mario have a mustache?"
+   "text": "Mario's mustache is a pixel trick.",
+   "pause": 0.12
   },
   {
    "text": "In 1981, a character was only a few pixels tall."

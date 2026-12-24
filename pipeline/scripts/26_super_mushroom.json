@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "In Super Mario Bros. from 1985, a mushroom makes Mario grow."
+   "text": "Mario's mushroom came from a famous book.",
+   "pause": 0.12
   },
   {
-   "text": "But why a mushroom?"
+   "text": "In 1985, a mushroom made Mario grow. But why a mushroom?",
+   "pause": 0.12
   },
   {
    "text": "Shigeru Miyamoto has said the idea came from Alice in Wonderland.",

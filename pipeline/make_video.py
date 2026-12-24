@@ -53,8 +53,8 @@ def font(sz):
 def tts(lines, voice, speed):
     from kokoro_onnx import Kokoro
     k = Kokoro(os.path.join(TTS_DIR, "kokoro.onnx"), os.path.join(TTS_DIR, "voices.bin"))
-    chunks, timing, t = [], [], 0.35
-    lead = np.zeros(int(SR * 0.35), dtype=np.float32)
+    chunks, timing, t = [], [], 0.05
+    lead = np.zeros(int(SR * 0.05), dtype=np.float32)
     chunks.append(lead)
     for line in lines:
         spoken = line.get("say", line["text"])
@@ -216,7 +216,7 @@ def text_c(d, y, txt, fnt, fill, shadow=(0, 0, 0), off=3):
     d.text((x, y), txt, font=fnt, fill=fill)
 
 
-def render(script, out_path, voice="am_michael", speed=1.08):
+def render(script, out_path, voice="am_michael", speed=1.14):
     pal = PALETTES[script.get("palette", "purple")]
     bg0, bg1, acc, acc2 = pal
     lines = script["lines"]
@@ -264,7 +264,7 @@ def render(script, out_path, voice="am_michael", speed=1.08):
     sf.write(wav, mix, SR)
 
     highlight = set(w.lower() for w in script.get("highlight", []))
-    f_tag, f_year, f_game, f_cap, f_hook, f_stamp = font(14), font(64), font(16), font(28), font(22), font(40)
+    f_tag, f_year, f_game, f_cap, f_hook, f_stamp = font(14), font(64), font(16), font(28), font(26), font(40)
     rng = random.Random(script["id"])
     stars = [(rng.randrange(W), rng.randrange(int(H * 0.6)), rng.random()) for _ in range(110)]
 
@@ -400,8 +400,8 @@ def render(script, out_path, voice="am_michael", speed=1.08):
         # hook banner
         if t < 2.4 and script.get("hook"):
             flash = int(t * 8) % 2 == 0
-            d.rectangle([0, 395, W, 440], fill=a1 if flash else a2)
-            text_c(d, 407, script["hook"], f_hook, (0, 0, 0), shadow=(255, 255, 255), off=1)
+            d.rectangle([0, 388, W, 446], fill=a1 if flash else a2)
+            text_c(d, 404, script["hook"], f_hook, (0, 0, 0), shadow=(255, 255, 255), off=1)
 
         # twist effects: stamp + particles
         if 0 <= since_twist < 1.2:

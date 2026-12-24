@@ -14,7 +14,12 @@
  ],
  "lines": [
   {
-   "text": "In 1980, Atari did not put game makers' names in its games."
+   "text": "One game maker hid his name in a secret room.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1980, Atari did not credit its game makers.",
+   "pause": 0.12
   },
   {
    "text": "Warren Robinett, who made the game Adventure, did not like that."

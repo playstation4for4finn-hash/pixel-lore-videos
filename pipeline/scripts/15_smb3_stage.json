@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "Look closely at Super Mario Bros. 3 from 1988."
+   "text": "Super Mario Bros. 3 is secretly a stage play.",
+   "pause": 0.12
   },
   {
-   "text": "The game starts with a curtain going up."
+   "text": "The game starts with a curtain going up.",
+   "pause": 0.12
   },
   {
    "text": "Platforms are bolted to the background. Some hang from the ceiling."

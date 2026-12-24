@@ -3,7 +3,7 @@
  "title": "The First Pong Machine Broke From Too Much Money (1972)",
  "year": "1972",
  "game": "Pong",
- "hook": "IT BROKE ON DAY TWO",
+ "hook": "TOO MUCH MONEY",
  "sprite": "coin",
  "palette": "green",
  "highlight": [
@@ -14,7 +14,12 @@
  ],
  "lines": [
   {
-   "text": "In 1972, Atari put its first Pong machine in a small bar in California."
+   "text": "The first Pong machine broke because of money.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1972, Atari put it in a small bar in California.",
+   "pause": 0.12
   },
   {
    "text": "Soon after, the bar owner called. The machine had stopped working."

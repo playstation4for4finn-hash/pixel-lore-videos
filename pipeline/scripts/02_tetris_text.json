@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "In 1984, a Moscow computer scientist built a game on a machine with no graphics."
+   "text": "The first Tetris had zero graphics.",
+   "pause": 0.12
   },
   {
-   "text": "His name was Alexey Pajitnov."
+   "text": "In 1984, Alexey Pajitnov built it on a computer in Moscow.",
+   "pause": 0.12
   },
   {
    "text": "His computer could only show letters and symbols."

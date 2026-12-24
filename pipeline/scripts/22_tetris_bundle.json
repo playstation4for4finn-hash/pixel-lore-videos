@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "When the Game Boy launched in America in 1989, it did not come with Mario."
+   "text": "The Game Boy came with Tetris, not Mario.",
+   "pause": 0.12
   },
   {
-   "text": "It came with Tetris."
+   "text": "And the reason was genius.",
+   "pause": 0.12
   },
   {
    "text": "A game dealer named Henk Rogers convinced Nintendo with one argument."

@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "You know the famous Pong beep."
+   "text": "The famous Pong beep was a shortcut.",
+   "pause": 0.12
   },
   {
-   "text": "In 1972, the engineer Allan Alcorn was told to add crowd sounds."
+   "text": "In 1972, the engineer Allan Alcorn was told to add crowd sounds.",
+   "pause": 0.12
   },
   {
    "text": "But he had no time and no budget."

@@ -14,7 +14,8 @@
  ],
  "lines": [
   {
-   "text": "Everybody knows Mario as a plumber."
+   "text": "Mario was not a plumber at first.",
+   "pause": 0.12
   },
   {
    "text": "But in his first game, Donkey Kong in 1981, he was a carpenter.",

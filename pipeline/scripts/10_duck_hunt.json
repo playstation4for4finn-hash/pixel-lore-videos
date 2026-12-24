@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "How did the Duck Hunt gun know you hit the duck?"
+   "text": "The Duck Hunt screen was secretly blinking.",
+   "pause": 0.12
   },
   {
-   "text": "The gun had no laser. It only had a light sensor."
+   "text": "The gun had no laser. It only had a light sensor.",
+   "pause": 0.12
   },
   {
    "text": "When you pulled the trigger, the screen turned black for a split second."

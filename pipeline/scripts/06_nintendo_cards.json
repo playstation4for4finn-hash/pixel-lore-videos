@@ -1,9 +1,9 @@
 {
  "id": 6,
- "title": "Nintendo Is Older Than Cars (1889)",
+ "title": "Nintendo Is Older Than Airplanes (1889)",
  "year": "1889",
  "game": "Nintendo",
- "hook": "OLDER THAN CARS",
+ "hook": "OLDER THAN AIRPLANES",
  "sprite": "cartridge",
  "palette": "red",
  "highlight": [
@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "Nintendo was founded in 1889."
+   "text": "Nintendo is older than the airplane.",
+   "pause": 0.12
   },
   {
-   "text": "That is before most people had ever seen a car."
+   "text": "It was founded in 1889.",
+   "pause": 0.12
   },
   {
    "text": "But it did not make video games."

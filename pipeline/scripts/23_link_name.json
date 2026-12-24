@@ -3,7 +3,7 @@
  "title": "Why Link Is Called Link (1986)",
  "year": "1986",
  "game": "The Legend of Zelda",
- "hook": "HIS NAME HAS A MEANING",
+ "hook": "HIS NAME IS A CLUE",
  "sprite": "heart",
  "palette": "purple",
  "highlight": [
@@ -13,10 +13,12 @@
  ],
  "lines": [
   {
-   "text": "The hero of Zelda is not called Zelda."
+   "text": "Link's name has a hidden meaning.",
+   "pause": 0.12
   },
   {
-   "text": "He is called Link. But why?"
+   "text": "The hero of Zelda is not called Zelda. So why Link?",
+   "pause": 0.12
   },
   {
    "text": "Nintendo's developers have explained it."

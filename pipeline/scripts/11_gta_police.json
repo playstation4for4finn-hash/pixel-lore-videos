@@ -14,10 +14,12 @@
  ],
  "lines": [
   {
-   "text": "The first Grand Theft Auto almost never happened."
+   "text": "GTA only exists because of a bug.",
+   "pause": 0.12
   },
   {
-   "text": "It started as a racing game called Race 'n' Chase."
+   "text": "It started as a racing game called Race 'n' Chase.",
+   "pause": 0.12
   },
   {
    "text": "Then a bug made the police cars crazy aggressive."

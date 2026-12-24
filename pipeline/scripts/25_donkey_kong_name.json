@@ -14,7 +14,12 @@
  ],
  "lines": [
   {
-   "text": "Donkey Kong is a gorilla. So why the donkey?"
+   "text": "There is no donkey in Donkey Kong.",
+   "pause": 0.12
+  },
+  {
+   "text": "He is a gorilla. So why the name?",
+   "pause": 0.12
   },
   {
    "text": "In 1981, Shigeru Miyamoto wanted a name that meant stubborn ape."

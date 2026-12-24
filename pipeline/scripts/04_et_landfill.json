@@ -15,7 +15,12 @@
  ],
  "lines": [
   {
-   "text": "In 1982, Atari had just five weeks to make a video game for the movie E.T."
+   "text": "Atari once buried its games in the desert.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1982, it had just five weeks to make a game for the movie E.T.",
+   "pause": 0.12
   },
   {
    "text": "The game came out in time for Christmas. Players hated it."

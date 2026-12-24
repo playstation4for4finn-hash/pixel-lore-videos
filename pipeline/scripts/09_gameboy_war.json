@@ -14,7 +14,12 @@
  ],
  "lines": [
   {
-   "text": "In 1991, a soldier took his Game Boy to the Gulf War."
+   "text": "This Game Boy survived a bombing.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 1991, a soldier took it to the Gulf War.",
+   "pause": 0.12
   },
   {
    "text": "During a bombing, the barracks caught fire."

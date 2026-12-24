@@ -13,10 +13,12 @@
  ],
  "lines": [
   {
-   "text": "The Legend of Zelda came out in 1986."
+   "text": "Zelda's name comes from a real person.",
+   "pause": 0.12
   },
   {
-   "text": "But where did the name Zelda come from?"
+   "text": "Not a princess. Not a myth.",
+   "pause": 0.12
   },
   {
    "text": "It came from a real woman: Zelda Fitzgerald.",
