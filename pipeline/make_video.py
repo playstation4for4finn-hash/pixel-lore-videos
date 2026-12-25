@@ -221,7 +221,7 @@ def render(script, out_path, voice="am_michael", speed=1.14):
     bg0, bg1, acc, acc2 = pal
     lines = script["lines"]
     voice_audio, timing = tts(lines, voice, speed)
-    total = len(voice_audio) / SR + 0.9
+    total = len(voice_audio) / SR + (1.6 if script.get("series_no") else 0.9)
     n_frames = int(total * FPS)
 
     # audio mix
@@ -338,16 +338,15 @@ def render(script, out_path, voice="am_michael", speed=1.14):
             d.line([(W / 2 + k * 8, horizon), (W / 2 + k * 70, H)], fill=a1, width=1)
         d.rectangle([0, horizon - 2, W, horizon], fill=a2)
 
-        text_c(d, 24, "PIXEL LORE", f_tag, a2, off=2)
+        if script.get("series_no"):
+            text_c(d, 24, f"PIXEL LORE  *  RETRO SECRET #{script['series_no']}", f_tag, a2, off=2)
+        else:
+            text_c(d, 24, "PIXEL LORE", f_tag, a2, off=2)
 
         # year: rolling digits then pop; shrinks after hook
-        if t < 0.7:
-            shown = "".join(str(rng.randrange(10)) if ch.isdigit() else ch for ch in year_s)
-        else:
-            shown = year_s
+        shown = year_s
         if t < 2.6:
-            pop = min(1.0, t / 0.3)
-            text_c(d, int(60 - (1 - pop) * 50), shown, f_year, a1, off=5)
+            text_c(d, 60, shown, f_year, a1, off=5)
             text_c(d, 140, script["game"].upper(), f_game, (255, 255, 255), off=2)
         else:
             k = min(1.0, (t - 2.6) / 0.3)
@@ -429,6 +428,10 @@ def render(script, out_path, voice="am_michael", speed=1.14):
                 alive.append(pt)
         particles = alive
 
+        # end card: follow for next secret
+        if script.get("series_no") and t > total - 1.5:
+            d.rectangle([0, 388, W, 446], fill=a2)
+            text_c(d, 404, f"FOLLOW FOR #{script['series_no'] + 1}", f_hook, (0, 0, 0), shadow=(255, 255, 255), off=1)
         # progress bar
         d.rectangle([0, H - 10, int(W * t / total), H], fill=a2)
 
