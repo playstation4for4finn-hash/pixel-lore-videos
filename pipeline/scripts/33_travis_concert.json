@@ -1,0 +1,49 @@
+{
+ "id": 33,
+ "title": "12 Million Players Watched One Fortnite Concert",
+ "year": "2020",
+ "game": "Fortnite",
+ "hook": "12 MILLION LIVE",
+ "sprite": "music",
+ "palette": "purple",
+ "highlight": [
+  "12",
+  "million",
+  "concert",
+  "Travis",
+  "Scott"
+ ],
+ "lines": [
+  {
+   "text": "12 million players went to one concert at the same time.",
+   "pause": 0.12
+  },
+  {
+   "text": "In April 2020, nobody could go to real concerts.",
+   "pause": 0.12
+  },
+  {
+   "text": "So Travis Scott played a show inside Fortnite."
+  },
+  {
+   "text": "More than 12 million players watched the first show live, all at once.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "He was a giant, walking across the whole island."
+  },
+  {
+   "text": "Were you there?"
+  }
+ ],
+ "caption": "12 million players went to ONE concert 🎤 #fortnite #travisscott #fortnitefacts #gamingfacts",
+ "tags": [
+  "fortnite",
+  "travis scott",
+  "fortnite concert",
+  "gaming facts",
+  "shorts"
+ ],
+ "series_no": 8
+}

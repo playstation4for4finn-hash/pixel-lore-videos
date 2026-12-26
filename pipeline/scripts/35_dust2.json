@@ -1,0 +1,49 @@
+{
+ "id": 35,
+ "title": "Dust 2 Was Made by a Fan (2001)",
+ "year": "2001",
+ "game": "Counter-Strike",
+ "hook": "MADE BY A FAN",
+ "sprite": "bomb",
+ "palette": "orange",
+ "highlight": [
+  "Dust",
+  "fan",
+  "2001",
+  "CS2"
+ ],
+ "lines": [
+  {
+   "text": "Dust 2 was made by a fan.",
+   "pause": 0.12
+  },
+  {
+   "text": "Counter-Strike itself started as a free mod.",
+   "pause": 0.12
+  },
+  {
+   "text": "A fan named Dave Johnston built a map called Dust."
+  },
+  {
+   "text": "Then he made a second one. Dust 2. In 2001.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "More than 20 years later, it is still in CS2."
+  },
+  {
+   "text": "Long A or B rush?"
+  }
+ ],
+ "caption": "Dust 2 was made by a fan in 2001 💣 #cs2 #dust2 #counterstrike #csgo #gamingfacts",
+ "tags": [
+  "cs2",
+  "dust 2",
+  "counter strike",
+  "csgo",
+  "gaming facts",
+  "shorts"
+ ],
+ "series_no": 16
+}

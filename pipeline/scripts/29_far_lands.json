@@ -1,0 +1,49 @@
+{
+ "id": 29,
+ "title": "A Man Has Walked in Minecraft Since 2011",
+ "year": "2011",
+ "game": "Minecraft",
+ "hook": "STILL WALKING",
+ "sprite": "clock",
+ "palette": "green",
+ "highlight": [
+  "Far",
+  "Lands",
+  "walking",
+  "2011",
+  "glitch"
+ ],
+ "lines": [
+  {
+   "text": "One man has been walking across a Minecraft world since 2011.",
+   "pause": 0.12
+  },
+  {
+   "text": "Old Minecraft worlds had a glitch called the Far Lands.",
+   "pause": 0.12
+  },
+  {
+   "text": "About 12 million blocks out, the terrain broke into giant walls."
+  },
+  {
+   "text": "In 2011, a YouTuber named Kurt J Mac started walking there. On foot.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "He turned it into a charity series that has run for years."
+  },
+  {
+   "text": "Would you walk that far?"
+  }
+ ],
+ "caption": "This man has walked in Minecraft since 2011 🚶 #minecraft #farlands #minecraftfacts #gamingfacts",
+ "tags": [
+  "minecraft",
+  "far lands",
+  "minecraft facts",
+  "gaming facts",
+  "shorts"
+ ],
+ "series_no": 17
+}

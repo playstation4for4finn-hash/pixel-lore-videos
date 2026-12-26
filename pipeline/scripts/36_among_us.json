@@ -1,0 +1,48 @@
+{
+ "id": 36,
+ "title": "Among Us Was Almost Dead for 2 Years",
+ "year": "2018",
+ "game": "Among Us",
+ "hook": "ALMOST DEAD",
+ "sprite": "robot",
+ "palette": "red",
+ "highlight": [
+  "2018",
+  "2020",
+  "streamers",
+  "dead"
+ ],
+ "lines": [
+  {
+   "text": "Among Us almost had no players.",
+   "pause": 0.12
+  },
+  {
+   "text": "It came out in 2018. Almost nobody played it.",
+   "pause": 0.12
+  },
+  {
+   "text": "For two years, it stayed tiny."
+  },
+  {
+   "text": "Then in 2020, big streamers found it, and it suddenly exploded.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "It became one of the biggest games in the world."
+  },
+  {
+   "text": "Who was always the impostor in your group?"
+  }
+ ],
+ "caption": "Among Us had almost no players for 2 years 🔪 #amongus #gamingfacts #gaming #indiegames",
+ "tags": [
+  "among us",
+  "innersloth",
+  "gaming facts",
+  "indie games",
+  "shorts"
+ ],
+ "series_no": 14
+}

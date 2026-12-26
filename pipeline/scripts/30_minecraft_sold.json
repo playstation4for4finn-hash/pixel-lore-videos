@@ -1,0 +1,49 @@
+{
+ "id": 30,
+ "title": "Minecraft Was Sold for $2.5 Billion (2014)",
+ "year": "2014",
+ "game": "Minecraft",
+ "hook": "2.5 BILLION",
+ "sprite": "money",
+ "palette": "green",
+ "highlight": [
+  "billion",
+  "Microsoft",
+  "Notch",
+  "sold"
+ ],
+ "lines": [
+  {
+   "text": "Minecraft was sold for 2.5 billion dollars.",
+   "pause": 0.12
+  },
+  {
+   "text": "In 2014, its creator Notch was tired of the pressure.",
+   "pause": 0.12
+  },
+  {
+   "text": "He had made the first version almost alone."
+  },
+  {
+   "text": "So he sold his company Mojang to Microsoft. For 2.5 billion dollars.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "Today Minecraft is the best-selling video game of all time."
+  },
+  {
+   "text": "Was that a good deal for Microsoft?"
+  }
+ ],
+ "caption": "Notch sold Minecraft for $2.5 BILLION 💰 #minecraft #notch #microsoft #minecraftfacts #gamingfacts",
+ "tags": [
+  "minecraft",
+  "notch",
+  "microsoft",
+  "minecraft facts",
+  "gaming facts",
+  "shorts"
+ ],
+ "series_no": 9
+}

@@ -1,0 +1,49 @@
+{
+ "id": 34,
+ "title": "CS:GO Had No Skins for a Whole Year",
+ "year": "2013",
+ "game": "CS:GO",
+ "hook": "NO SKINS AT FIRST",
+ "sprite": "star",
+ "palette": "orange",
+ "highlight": [
+  "skins",
+  "cases",
+  "2013",
+  "car"
+ ],
+ "lines": [
+  {
+   "text": "CS:GO had no skins when it came out.",
+   "pause": 0.12
+  },
+  {
+   "text": "It launched in 2012 with plain weapons only.",
+   "pause": 0.12
+  },
+  {
+   "text": "Skins and cases only arrived one year later, in an update called Arms Deal.",
+   "twist": true,
+   "pause": 0.3
+  },
+  {
+   "text": "That update changed everything."
+  },
+  {
+   "text": "Today some rare skins sell for more than a car."
+  },
+  {
+   "text": "What is your favorite skin?"
+  }
+ ],
+ "caption": "CS:GO had NO skins for a whole year 🔫 #csgo #cs2 #counterstrike #skins #gamingfacts",
+ "tags": [
+  "cs2",
+  "csgo",
+  "counter strike",
+  "skins",
+  "gaming facts",
+  "shorts"
+ ],
+ "series_no": 11
+}
