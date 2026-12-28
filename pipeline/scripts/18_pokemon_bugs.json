@@ -15,21 +15,19 @@
  "lines": [
   {
    "text": "Pokémon started with real bugs.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "As a kid in Japan, Satoshi Tajiri loved collecting insects."
-  },
-  {
-   "text": "He wanted kids to feel that same joy of catching and collecting."
+   "text": "As a kid, Satoshi Tajiri loved collecting insects.",
+   "pause": 0.1
   },
   {
    "text": "Then he saw the Game Boy link cable, and imagined creatures crawling through it.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "That idea became Pokémon, and trading was born."
+   "text": "That idea became Pokémon."
   },
   {
    "text": "Which was your first Pokémon?"
@@ -43,5 +41,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 18
+ "series_no": 18,
+ "bg": "runner"
 }

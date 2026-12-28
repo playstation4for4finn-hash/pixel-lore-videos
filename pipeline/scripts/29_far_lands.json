@@ -15,20 +15,17 @@
  ],
  "lines": [
   {
-   "text": "One man has been walking across a Minecraft world since 2011.",
-   "pause": 0.12
+   "text": "One man has walked across a Minecraft world since 2011.",
+   "pause": 0.1
   },
   {
-   "text": "Old Minecraft worlds had a glitch called the Far Lands.",
-   "pause": 0.12
+   "text": "Far out, old worlds broke into giant glitched walls.",
+   "pause": 0.1
   },
   {
-   "text": "About 12 million blocks out, the terrain broke into giant walls."
-  },
-  {
-   "text": "In 2011, a YouTuber named Kurt J Mac started walking there. On foot.",
+   "text": "A YouTuber named Kurt J Mac set out to walk there. On foot.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
    "text": "He turned it into a charity series that has run for years."
@@ -45,5 +42,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 17
+ "series_no": 17,
+ "bg": "runner"
 }

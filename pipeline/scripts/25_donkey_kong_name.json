@@ -15,28 +15,22 @@
  "lines": [
   {
    "text": "There is no donkey in Donkey Kong.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
    "text": "He is a gorilla. So why the name?",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "In 1981, Shigeru Miyamoto wanted a name that meant stubborn ape."
-  },
-  {
-   "text": "He was told donkey can mean stubborn or silly in English.",
+   "text": "Miyamoto was told donkey can mean stubborn or silly in English.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "Kong was used for big apes in movies."
+   "text": "And Kong was used for big apes in movies."
   },
   {
-   "text": "Put together: Donkey Kong. Nintendo staff in America thought it was a strange name."
-  },
-  {
-   "text": "Is it a good name or not?"
+   "text": "Good name or not?"
   }
  ],
  "caption": "Donkey Kong's name is a translation story 🦍 #donkeykong #nintendo #retrogaming #gamingfacts #arcade",
@@ -47,5 +41,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 27
+ "series_no": 27,
+ "bg": "runner"
 }

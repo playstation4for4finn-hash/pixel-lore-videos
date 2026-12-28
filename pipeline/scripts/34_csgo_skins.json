@@ -14,26 +14,23 @@
  ],
  "lines": [
   {
-   "text": "CS:GO had no skins when it came out.",
-   "pause": 0.12
+   "text": "CS:GO had zero skins at launch.",
+   "pause": 0.1
   },
   {
-   "text": "It launched in 2012 with plain weapons only.",
-   "pause": 0.12
+   "text": "In 2012, every gun looked plain and boring.",
+   "pause": 0.1
   },
   {
-   "text": "Skins and cases only arrived one year later, in an update called Arms Deal.",
+   "text": "Skins only came a whole year later, in an update called Arms Deal.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "That update changed everything."
+   "text": "Now some rare skins sell for more than a car."
   },
   {
-   "text": "Today some rare skins sell for more than a car."
-  },
-  {
-   "text": "What is your favorite skin?"
+   "text": "Which skin would you buy?"
   }
  ],
  "caption": "CS:GO had NO skins for a whole year 🔫 #csgo #cs2 #counterstrike #skins #gamingfacts",
@@ -45,5 +42,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 11
+ "series_no": 11,
+ "bg": "runner"
 }

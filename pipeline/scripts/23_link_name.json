@@ -14,22 +14,19 @@
  "lines": [
   {
    "text": "Link's name has a hidden meaning.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "The hero of Zelda is not called Zelda. So why Link?",
-   "pause": 0.12
-  },
-  {
-   "text": "Nintendo's developers have explained it."
+   "text": "The hero of Zelda is not Zelda. So why Link?",
+   "pause": 0.1
   },
   {
    "text": "He is the link between you, the player, and the game world.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "That is also why he almost never talks. He is meant to be you."
+   "text": "That is why he almost never talks. He is meant to be you."
   },
   {
    "text": "Did you ever call him Zelda?"
@@ -43,5 +40,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 23
+ "series_no": 23,
+ "bg": "runner"
 }

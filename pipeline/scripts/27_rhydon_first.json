@@ -15,25 +15,19 @@
  "lines": [
   {
    "text": "Pokémon number one is not Bulbasaur.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
    "text": "Yes, the Pokédex starts with Bulbasaur.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "But inside the code of the very first Pokémon games, the order was different."
-  },
-  {
-   "text": "There, Pokémon number one is Rhydon.",
+   "text": "But in the code of the first games, number one is Rhydon.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "That is why many fans believe Rhydon was the first Pokémon ever created."
-  },
-  {
-   "text": "Bulbasaur is only number one hundred fifty-three in that hidden list."
+   "text": "Many fans believe Rhydon was the first Pokémon ever created."
   },
   {
    "text": "Who should be number one?"
@@ -47,5 +41,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 25
+ "series_no": 25,
+ "bg": "runner"
 }

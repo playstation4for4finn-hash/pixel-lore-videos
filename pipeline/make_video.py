@@ -216,6 +216,104 @@ def text_c(d, y, txt, fnt, fill, shadow=(0, 0, 0), off=3):
     d.text((x, y), txt, font=fnt, fill=fill)
 
 
+# ---------- runner background (original pixel parkour scene) ----------
+HERO = [
+    "..XXXXXX..",
+    ".XXXXXXXX.",
+    ".XX.XX.XX.",
+    ".XXXXXXXX.",
+    ".XXX..XXX.",
+    "..XXXXXX..",
+]
+LEGS_A = ["..X....X..", ".X......X."]
+LEGS_B = ["...X..X...", "...X..X..."]
+
+
+def draw_runner(d, t, top, acc, acc2, bg0, rng_seed):
+    """Endless side-scrolling block run in the bottom part of the frame."""
+    speed = 150.0
+    hx = 140                     # hero screen x
+    ground = H - 110             # ground line y
+    # sky band
+    for y in range(top, H):
+        k = (y - top) / (H - top)
+        c = tuple(int(bg0[i] * (1 - k) * 0.7 + 8 * k) for i in range(3))
+        d.line([(0, y), (W, y)], fill=c)
+    d.rectangle([0, top, W, top + 2], fill=acc2)
+    # far hills (slow parallax)
+    off = (t * speed * 0.2) % 120
+    for i in range(-1, W // 120 + 2):
+        x = i * 120 - off
+        hgt = 40 + (i * 37 % 5) * 9 + int(((t * speed * 0.2) // 120 + i) * 53 % 4) * 6
+        d.rectangle([x, ground - hgt, x + 116, ground], fill=tuple(int(v * 0.35) for v in acc))
+    # mid pillars (medium parallax)
+    off = (t * speed * 0.5) % 90
+    for i in range(-1, W // 90 + 2):
+        x = i * 90 - off
+        d.rectangle([x + 30, ground - 70, x + 46, ground], fill=tuple(int(v * 0.55) for v in acc2))
+    # obstacles in world space
+    world = t * speed
+    gap = 260
+    first = int((world - hx - 80) // gap)
+    obstacles = []
+    for k in range(first, first + W // gap + 3):
+        if k < 2:
+            continue
+        ox = k * gap
+        kind = (k * 7 + rng_seed) % 3
+        obstacles.append((ox, kind))
+    # ground tiles
+    toff = world % 24
+    for i in range(-1, W // 24 + 2):
+        x = int(i * 24 - toff)
+        d.rectangle([x, ground, x + 23, ground + 8], fill=acc)
+        d.rectangle([x, ground + 9, x + 23, H], fill=tuple(int(v * 0.4) for v in acc))
+        d.rectangle([x + 4, ground + 20, x + 9, ground + 25], fill=tuple(int(v * 0.6) for v in acc))
+    # obstacles + coins
+    cxw = world + hx
+    for ox, kind in obstacles:
+        sx = int(ox - world)
+        if kind == 0:   # crate stack
+            d.rectangle([sx - 22, ground - 42, sx + 22, ground - 1], fill=acc2)
+            d.rectangle([sx - 16, ground - 36, sx + 16, ground - 7], outline=(0, 0, 0), width=3)
+        elif kind == 1:  # spikes
+            for j in range(3):
+                bx = sx - 27 + j * 18
+                d.polygon([(bx, ground), (bx + 9, ground - 30), (bx + 18, ground)], fill=(240, 240, 240))
+        else:            # tall block
+            d.rectangle([sx - 18, ground - 60, sx + 18, ground - 1], fill=acc)
+            d.rectangle([sx - 18, ground - 60, sx + 18, ground - 52], fill=(255, 255, 255))
+        if cxw < ox:     # coin not yet collected
+            cy = ground - 130 + int(math.sin(t * 6 + ox) * 4)
+            w = 9 if int(t * 8) % 2 else 4
+            d.rectangle([sx - w, cy - 10, sx + w, cy + 10], fill=(255, 220, 0))
+        elif cxw - ox < 30:  # sparkle after pickup
+            r = int((cxw - ox) * 0.8)
+            for (dx, dy) in ((r, 0), (-r, 0), (0, r), (0, -r)):
+                d.rectangle([sx + dx - 2, ground - 130 + dy - 3, sx + dx + 3, ground - 130 + dy + 3], fill=(255, 240, 120))
+    # hero jump arc over nearest obstacle
+    lift = 0.0
+    for ox, kind in obstacles:
+        dx = cxw - ox
+        if abs(dx) < 95:
+            lift = max(lift, 1 - (dx / 95) ** 2)
+    hy = ground - int(lift * 140)
+    px = 6
+    rows = HERO + (LEGS_A if int(t * 10) % 2 == 0 or lift > 0 else LEGS_B)
+    x0, y0 = hx - 5 * px, hy - len(rows) * px
+    d.rectangle([hx - 26, ground + 2, hx + 26, ground + 6], fill=(0, 0, 0))  # shadow
+    for yy, row in enumerate(rows):
+        for xx, c in enumerate(row):
+            if c == "X":
+                col = (255, 255, 255) if yy in (2,) else acc2
+                if yy >= len(HERO):
+                    col = (255, 255, 255)
+                d.rectangle([x0 + xx * px, y0 + yy * px, x0 + xx * px + px - 1, y0 + yy * px + px - 1], fill=col)
+    # eyes
+    for ex in (2, 6):
+        d.rectangle([x0 + ex * px + 1, y0 + 2 * px, x0 + ex * px + px, y0 + 3 * px - 1], fill=(0, 0, 0))
+
+
 def render(script, out_path, voice="am_michael", speed=1.14):
     pal = PALETTES[script.get("palette", "purple")]
     bg0, bg1, acc, acc2 = pal
@@ -328,15 +426,18 @@ def render(script, out_path, voice="am_michael", speed=1.14):
                 d.rectangle([x0, y0, x0 + 6, y0 + 6], outline=b["c"])
         # synthwave floor, speeds up after twist
         horizon = int(H * 0.66)
-        speed = 2
-        for k in range(1, 14):
-            z = (k + (t * speed) % 1)
-            y = horizon + int((H - horizon) * (1 / (14 - z + 1)) * 1.6)
-            if y < H:
-                d.line([(0, y), (W, y)], fill=a1, width=1)
-        for k in range(-12, 13):
-            d.line([(W / 2 + k * 8, horizon), (W / 2 + k * 70, H)], fill=a1, width=1)
-        d.rectangle([0, horizon - 2, W, horizon], fill=a2)
+        if script.get("bg") == "runner":
+            draw_runner(d, t, horizon, acc, acc2, bg0, script["id"])
+        else:
+            speed = 2
+            for k in range(1, 14):
+                z = (k + (t * speed) % 1)
+                y = horizon + int((H - horizon) * (1 / (14 - z + 1)) * 1.6)
+                if y < H:
+                    d.line([(0, y), (W, y)], fill=a1, width=1)
+            for k in range(-12, 13):
+                d.line([(W / 2 + k * 8, horizon), (W / 2 + k * 70, H)], fill=a1, width=1)
+            d.rectangle([0, horizon - 2, W, horizon], fill=a2)
 
         if script.get("series_no"):
             text_c(d, 24, f"PIXEL LORE  *  RETRO SECRET #{script['series_no']}", f_tag, a2, off=2)

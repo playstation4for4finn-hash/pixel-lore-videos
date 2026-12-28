@@ -15,24 +15,22 @@
  "lines": [
   {
    "text": "Mario's mustache is a pixel trick.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "In 1981, a character was only a few pixels tall."
+   "text": "In 1981, Mario was only a few pixels tall.",
+   "pause": 0.1
   },
   {
    "text": "A mouth was too hard to draw, so Miyamoto gave him a mustache.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
    "text": "Hair was too hard to animate, so he got a cap."
   },
   {
-   "text": "And overalls made his arms easy to see when he moved."
-  },
-  {
-   "text": "Mario is basically a pixel trick. Did you know?"
+   "text": "Did you know?"
   }
  ],
  "caption": "Mario's mustache is a pixel trick 👨 #mario #nintendo #pixelart #retrogaming #gamingfacts",
@@ -44,5 +42,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 24
+ "series_no": 24,
+ "bg": "runner"
 }

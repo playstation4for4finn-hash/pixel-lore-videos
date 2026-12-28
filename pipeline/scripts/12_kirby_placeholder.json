@@ -13,25 +13,23 @@
  ],
  "lines": [
   {
-   "text": "Kirby was supposed to be temporary.",
-   "pause": 0.12
+   "text": "Kirby was never meant to be the hero.",
+   "pause": 0.1
   },
   {
-   "text": "In 1992, the designer drew a simple round blob."
+   "text": "In 1992, the designer drew a simple round blob.",
+   "pause": 0.1
   },
   {
-   "text": "It was only a placeholder, to test the game until the real hero was ready.",
+   "text": "It was only a placeholder, until the real hero was ready.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "But the team got used to the little round guy."
+   "text": "But the team loved it. So the blob stayed."
   },
   {
-   "text": "So the placeholder became the final character."
-  },
-  {
-   "text": "Should Kirby have looked different? Yes or no?"
+   "text": "Should Kirby look different?"
   }
  ],
  "caption": "Kirby was only supposed to be temporary 🩷 #kirby #nintendo #retrogaming #gamingfacts #gaming",
@@ -42,5 +40,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 12
+ "series_no": 12,
+ "bg": "runner"
 }

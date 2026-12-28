@@ -15,25 +15,19 @@
  "lines": [
   {
    "text": "Sonic is blue for a business reason.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
    "text": "In 1991, Sega needed a hero to beat Mario.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "They tested many designs. A rabbit, a dog, even a man in pajamas."
-  },
-  {
-   "text": "The winner was a fast hedgehog."
-  },
-  {
-   "text": "And his blue color? It matches the blue of the Sega logo.",
+   "text": "His blue color matches the blue of the Sega logo.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "Sonic was a walking advertisement for Sega."
+   "text": "Sonic was a walking advertisement."
   },
   {
    "text": "Team Sonic or Team Mario?"
@@ -47,5 +41,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 21
+ "series_no": 21,
+ "bg": "runner"
 }

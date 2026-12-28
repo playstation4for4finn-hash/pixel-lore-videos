@@ -16,25 +16,22 @@
  "lines": [
   {
    "text": "Fortnite Battle Royale was made in about two months.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
    "text": "In 2017, Fortnite was only a paid zombie game.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "Then another battle royale game became a giant hit."
-  },
-  {
-   "text": "Epic built its own battle royale mode in about two months, and made it free.",
+   "text": "Epic built a battle royale mode in about two months, and made it free.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "Within a year, Fortnite had over 100 million players."
+   "text": "Within a year, it had over 100 million players."
   },
   {
-   "text": "Did you play the first season?"
+   "text": "Did you play season one?"
   }
  ],
  "caption": "Fortnite Battle Royale took only 2 months to make ⏱️ #fortnite #battleroyale #fortnitefacts #gamingfacts",
@@ -45,5 +42,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 19
+ "series_no": 19,
+ "bg": "runner"
 }

@@ -15,21 +15,18 @@
  "lines": [
   {
    "text": "Mario was not a plumber at first.",
-   "pause": 0.12
+   "pause": 0.1
   },
   {
-   "text": "But in his first game, Donkey Kong in 1981, he was a carpenter.",
+   "text": "In his first game, Donkey Kong in 1981, he was a carpenter.",
    "twist": true,
-   "pause": 0.3
+   "pause": 0.25
   },
   {
-   "text": "He climbed a construction site to save Pauline."
+   "text": "He only moved to pipes in 1983, in Mario Bros."
   },
   {
-   "text": "Only in 1983, in Mario Bros., did he move to pipes and sewers."
-  },
-  {
-   "text": "That is when Mario became a plumber."
+   "text": "That is when he became a plumber."
   },
   {
    "text": "Did you know Mario changed jobs?"
@@ -44,5 +41,6 @@
   "gaming facts",
   "shorts"
  ],
- "series_no": 20
+ "series_no": 20,
+ "bg": "runner"
 }
