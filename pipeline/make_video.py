@@ -440,7 +440,7 @@ def render(script, out_path, voice="am_michael", speed=1.14):
             d.rectangle([0, horizon - 2, W, horizon], fill=a2)
 
         if script.get("series_no"):
-            text_c(d, 24, f"PIXEL LORE  *  RETRO SECRET #{script['series_no']}", f_tag, a2, off=2)
+            text_c(d, 24, f"PIXEL LORE  *  GAMING SECRET #{script['series_no']}", f_tag, a2, off=2)
         else:
             text_c(d, 24, "PIXEL LORE", f_tag, a2, off=2)
 
