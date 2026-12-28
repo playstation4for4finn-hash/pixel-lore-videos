@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "Among Us almost had no players.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "ghost"
   },
   {
    "text": "It came out in 2018, and almost nobody played it.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "clock"
   },
   {
    "text": "Then in 2020, big streamers found it, and it exploded.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "It became one of the biggest games in the world."
+   "text": "It became one of the biggest games in the world.",
+   "icon": "trophy"
   },
   {
-   "text": "Who was always sus in your group?"
+   "text": "Who was always sus in your group?",
+   "icon": "ghost"
   }
  ],
  "caption": "Among Us had almost no players for 2 years 🔪 #amongus #gamingfacts #gaming #indiegames",

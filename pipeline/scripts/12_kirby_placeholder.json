@@ -14,22 +14,27 @@
  "lines": [
   {
    "text": "Kirby was never meant to be the hero.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "star"
   },
   {
    "text": "In 1992, the designer drew a simple round blob.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "book"
   },
   {
    "text": "It was only a placeholder, until the real hero was ready.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "But the team loved it. So the blob stayed."
+   "text": "But the team loved it. So the blob stayed.",
+   "icon": "heart"
   },
   {
-   "text": "Should Kirby look different?"
+   "text": "Should Kirby look different?",
+   "icon": "star"
   }
  ],
  "caption": "Kirby was only supposed to be temporary 🩷 #kirby #nintendo #retrogaming #gamingfacts #gaming",

@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "There is no donkey in Donkey Kong.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "crown"
   },
   {
    "text": "He is a gorilla. So why the name?",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "skull"
   },
   {
    "text": "Miyamoto was told donkey can mean stubborn or silly in English.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "And Kong was used for big apes in movies."
+   "text": "And Kong was used for big apes in movies.",
+   "icon": "tv"
   },
   {
-   "text": "Good name or not?"
+   "text": "Good name or not?",
+   "icon": "crown"
   }
  ],
  "caption": "Donkey Kong's name is a translation story 🦍 #donkeykong #nintendo #retrogaming #gamingfacts #arcade",

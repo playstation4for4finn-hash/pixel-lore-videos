@@ -14,22 +14,27 @@
  "lines": [
   {
    "text": "Link's name has a hidden meaning.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "heart"
   },
   {
    "text": "The hero of Zelda is not Zelda. So why Link?",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "crown"
   },
   {
    "text": "He is the link between you, the player, and the game world.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "That is why he almost never talks. He is meant to be you."
+   "text": "That is why he almost never talks. He is meant to be you.",
+   "icon": "controller"
   },
   {
-   "text": "Did you ever call him Zelda?"
+   "text": "Did you ever call him Zelda?",
+   "icon": "crown"
   }
  ],
  "caption": "Link's name has a secret meaning 🗡️ #zelda #link #nintendo #retrogaming #gamingfacts",

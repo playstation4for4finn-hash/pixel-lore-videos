@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "The Roblox oof was not made for Roblox.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "skull"
   },
   {
    "text": "For years, you heard it every time you died.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "skull"
   },
   {
    "text": "But it was first made for a different game, called Messiah, in 2000.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "In 2022, Roblox replaced it."
+   "text": "In 2022, Roblox replaced it.",
+   "icon": "clock"
   },
   {
-   "text": "Do you miss the old oof?"
+   "text": "Do you miss the old oof?",
+   "icon": "skull"
   }
  ],
  "caption": "The Roblox oof came from a different game 💀 #roblox #oof #robloxfacts #gamingfacts",

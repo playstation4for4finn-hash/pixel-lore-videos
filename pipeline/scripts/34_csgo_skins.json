@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "CS:GO had zero skins at launch.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "crown"
   },
   {
    "text": "In 2012, every gun looked plain and boring.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "clock"
   },
   {
    "text": "Skins only came a whole year later, in an update called Arms Deal.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "Now some rare skins sell for more than a car."
+   "text": "Now some rare skins sell for more than a car.",
+   "icon": "money"
   },
   {
-   "text": "Which skin would you buy?"
+   "text": "Which skin would you buy?",
+   "icon": "crown"
   }
  ],
  "caption": "CS:GO had NO skins for a whole year 🔫 #csgo #cs2 #counterstrike #skins #gamingfacts",

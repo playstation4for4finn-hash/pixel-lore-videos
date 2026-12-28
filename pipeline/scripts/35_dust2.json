@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "Dust 2 was made by a fan.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "bomb"
   },
   {
    "text": "Counter-Strike itself started as a free mod.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "bomb"
   },
   {
    "text": "A fan named Dave Johnston built Dust. Then he made Dust 2, in 2001.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "More than 20 years later, it is still in CS2."
+   "text": "More than 20 years later, it is still in CS2.",
+   "icon": "clock"
   },
   {
-   "text": "Long A or B rush?"
+   "text": "Long A or B rush?",
+   "icon": "bomb"
   }
  ],
  "caption": "Dust 2 was made by a fan in 2001 💣 #cs2 #dust2 #counterstrike #csgo #gamingfacts",

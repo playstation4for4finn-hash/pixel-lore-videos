@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "Super Mario Bros. 3 is secretly a stage play.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "star"
   },
   {
    "text": "The game starts with a curtain going up.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "tv"
   },
   {
-   "text": "Platforms are bolted to the background, and Mario exits backstage."
+   "text": "Platforms are bolted to the background, and Mario exits backstage.",
+   "icon": "tv"
   },
   {
    "text": "Miyamoto confirmed it: the whole game is a play.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "Did you ever notice the curtain?"
+   "text": "Did you ever notice the curtain?",
+   "icon": "tv"
   }
  ],
  "caption": "Super Mario Bros. 3 is a stage play 🎭 #mario #nintendo #retrogaming #gamingfacts #nes",

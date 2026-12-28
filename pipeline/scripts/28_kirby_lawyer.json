@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "Kirby might be named after a lawyer.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "heart"
   },
   {
    "text": "In 1983, a movie studio sued Nintendo over Donkey Kong.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "money"
   },
   {
    "text": "Nintendo's lawyer, John Kirby, fought back, and Nintendo won.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "Many say Kirby's name was a thank-you."
+   "text": "Many say Kirby's name was a thank-you.",
+   "icon": "heart"
   },
   {
-   "text": "Did you know?"
+   "text": "Did you know?",
+   "icon": "star"
   }
  ],
  "caption": "Kirby might be named after Nintendo's lawyer ⚖️ #kirby #nintendo #donkeykong #retrogaming #gamingfacts",

@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "Pokémon started with real bugs.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "heart"
   },
   {
    "text": "As a kid, Satoshi Tajiri loved collecting insects.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "heart"
   },
   {
    "text": "Then he saw the Game Boy link cable, and imagined creatures crawling through it.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "That idea became Pokémon."
+   "text": "That idea became Pokémon.",
+   "icon": "star"
   },
   {
-   "text": "Which was your first Pokémon?"
+   "text": "Which was your first Pokémon?",
+   "icon": "star"
   }
  ],
  "caption": "Pokémon was inspired by bug collecting 🐛 #pokemon #gameboy #retrogaming #gamingfacts #nintendo",

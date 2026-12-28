@@ -472,8 +472,12 @@ def render(script, out_path, voice="am_michael", speed=1.14):
         line_words = [w for w in words if w[3] == li]
         shown_w = [w for w in line_words if w[0] <= t]
         if shown_w:
-            wrapped = wrap_words([w[2] for w in line_words], f_cap, W - 50, d)
-            box_h = len(wrapped) * 46 + 24
+            fc, rh = f_cap, 46
+            wrapped = wrap_words([w[2] for w in line_words], fc, W - 50, d)
+            if len(wrapped) > 3:  # long line: smaller text so the box stays above the runner
+                fc, rh = font(22), 36
+                wrapped = wrap_words([w[2] for w in line_words], fc, W - 50, d)
+            box_h = len(wrapped) * rh + 24
             y = 470
             # box slides up on line start
             yo = int((1 - min(1.0, lt / 0.15)) * 30)
@@ -481,7 +485,7 @@ def render(script, out_path, voice="am_michael", speed=1.14):
             d.rectangle([14, y - 16 + yo, W - 14, y - 16 + box_h + yo], outline=a1, width=3)
             idx = 0
             for row in wrapped:
-                roww = d.textlength(" ".join(row), font=f_cap)
+                roww = d.textlength(" ".join(row), font=fc)
                 x = (W - roww) / 2
                 for w in row:
                     if idx < len(shown_w):
@@ -491,11 +495,11 @@ def render(script, out_path, voice="am_michael", speed=1.14):
                         dy = -4 if cur else 0
                         if cur and col == (255, 255, 255):
                             col = a2
-                        d.text((x + 2, y + 2 + yo + dy), w, font=f_cap, fill=(60, 60, 60))
-                        d.text((x, y + yo + dy), w, font=f_cap, fill=col)
-                    x += d.textlength(w + " ", font=f_cap)
+                        d.text((x + 2, y + 2 + yo + dy), w, font=fc, fill=(60, 60, 60))
+                        d.text((x, y + yo + dy), w, font=fc, fill=col)
+                    x += d.textlength(w + " ", font=fc)
                     idx += 1
-                y += 46
+                y += rh
 
         # hook banner
         if t < 2.4 and script.get("hook"):
@@ -532,7 +536,7 @@ def render(script, out_path, voice="am_michael", speed=1.14):
         # end card: follow for next secret
         if script.get("series_no") and t > total - 1.5:
             d.rectangle([0, 388, W, 446], fill=a2)
-            text_c(d, 404, f"FOLLOW FOR #{script['series_no'] + 1}", f_hook, (0, 0, 0), shadow=(255, 255, 255), off=1)
+            text_c(d, 404, ("FOLLOW FOR MORE" if script['series_no'] >= 28 else f"FOLLOW FOR #{script['series_no'] + 1}"), f_hook, (0, 0, 0), shadow=(255, 255, 255), off=1)
         # progress bar
         d.rectangle([0, H - 10, int(W * t / total), H], fill=a2)
 

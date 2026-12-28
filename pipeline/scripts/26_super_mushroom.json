@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "Mario's mushroom came from a famous book.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "star"
   },
   {
    "text": "In 1985, a mushroom made Mario grow. But why?",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "star"
   },
   {
    "text": "Miyamoto has said the idea came from Alice in Wonderland.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "Alice eats a mushroom and grows bigger or smaller."
+   "text": "Alice eats a mushroom and grows bigger or smaller.",
+   "icon": "book"
   },
   {
-   "text": "What is the best power-up ever?"
+   "text": "What is the best power-up ever?",
+   "icon": "trophy"
   }
  ],
  "caption": "Mario's mushroom came from Alice in Wonderland 🍄 #mario #nintendo #retrogaming #gamingfacts #nes",

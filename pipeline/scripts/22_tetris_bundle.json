@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "The Game Boy came with Tetris, not Mario.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "cartridge"
   },
   {
    "text": "A game dealer named Henk Rogers convinced Nintendo.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "money"
   },
   {
    "text": "If you want only boys to buy it, pack in Mario. If you want everyone, pack in Tetris.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "He was right. The Game Boy became a giant hit."
+   "text": "He was right. The Game Boy became a giant hit.",
+   "icon": "trophy"
   },
   {
-   "text": "Tetris or Mario?"
+   "text": "Tetris or Mario?",
+   "icon": "cartridge"
   }
  ],
  "caption": "The Game Boy came with Tetris for a genius reason 🧱 #gameboy #tetris #nintendo #retrogaming #gamingfacts",

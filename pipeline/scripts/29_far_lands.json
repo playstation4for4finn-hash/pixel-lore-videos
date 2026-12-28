@@ -16,22 +16,27 @@
  "lines": [
   {
    "text": "One man has walked across a Minecraft world since 2011.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "clock"
   },
   {
    "text": "Far out, old worlds broke into giant glitched walls.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "lightning"
   },
   {
    "text": "A YouTuber named Kurt J Mac set out to walk there. On foot.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "He turned it into a charity series that has run for years."
+   "text": "He turned it into a charity series that has run for years.",
+   "icon": "heart"
   },
   {
-   "text": "Would you walk that far?"
+   "text": "Would you walk that far?",
+   "icon": "clock"
   }
  ],
  "caption": "This man has walked in Minecraft since 2011 🚶 #minecraft #farlands #minecraftfacts #gamingfacts",

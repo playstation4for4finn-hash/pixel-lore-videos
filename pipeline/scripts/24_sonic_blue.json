@@ -15,22 +15,27 @@
  "lines": [
   {
    "text": "Sonic is blue for a business reason.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "lightning"
   },
   {
    "text": "In 1991, Sega needed a hero to beat Mario.",
-   "pause": 0.1
+   "pause": 0.1,
+   "icon": "trophy"
   },
   {
    "text": "His blue color matches the blue of the Sega logo.",
    "twist": true,
-   "pause": 0.25
+   "pause": 0.25,
+   "icon": "bang"
   },
   {
-   "text": "Sonic was a walking advertisement."
+   "text": "Sonic was a walking advertisement.",
+   "icon": "money"
   },
   {
-   "text": "Team Sonic or Team Mario?"
+   "text": "Team Sonic or Team Mario?",
+   "icon": "lightning"
   }
  ],
  "caption": "Sonic is blue for a business reason 💙 #sonic #sega #retrogaming #gamingfacts #90s",
