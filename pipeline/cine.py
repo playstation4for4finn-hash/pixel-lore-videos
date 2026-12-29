@@ -79,7 +79,7 @@ def particles(im, t, i):
 def render(ep, out):
     FOG[:] = ep["fog"]
     lines = [dict(text=x[1:] if x.startswith("*") else x, twist=x.startswith("*"), pause=0.3) for x in ep["lines"]]
-    voice, timing = tts(lines, "am_onyx", 1.08)
+    voice, timing = tts(lines, "am_michael", 1.1)
     T = len(voice)/SR + 1.6
     N = int(T*FPS)
     starts = [a for a, b, l in timing]; starts[0] = 0
@@ -121,8 +121,7 @@ def render(ep, out):
         while t < T: add(t, boom(0.16)); add(t+0.18, boom(0.11)); t += 0.9
     mix *= 0.9
     wet = voice.copy()
-    for dl, g in ((0.043,.2), (0.089,.14), (0.151,.09), (0.233,.06)):
-        k = int(SR*dl); wet[k:] += voice[:-k]*g
+    mix *= 0.75  # keep music and effects under the voice
     mix[:len(wet)] += wet
     mix /= max(1.0, np.abs(mix).max()/0.97)
     sf.write(out + ".wav", mix, SR)
